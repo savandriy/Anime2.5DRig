@@ -1,0 +1,17 @@
+{
+  "name": "anime25drig-control",
+  "private": true,
+  "description": "Avatar control API for the Anime2.5DRig fork: TypeScript sources in src/, built to classic scripts next to this file",
+  "scripts": {
+    "types": "node scripts/gen-types.mjs",
+    "typecheck": "tsc --noEmit -p .",
+    "build": "npm run typecheck && node scripts/build.mjs",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "esbuild": "^0.28.2",
+    "json-schema-to-typescript": "^16.0.0",
+    "typescript": "^7.0.2"
+  }
+}

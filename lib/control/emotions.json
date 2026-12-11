@@ -1,0 +1,52 @@
+{
+  "_comment": "Emotion -> look. layers: expr_* layers shown (switched in only when intensity >= 0.35). blush, glow: 0..1 levels. blink: false when the eyes are already closed. params: offsets added to the rig's parameters (angleX/Y/Z head turn and tilt, eyeX/Y gaze with Y down, brow, mouthForm, eyeOpenL/R, irisScale, body). Levels and offsets are scaled by intensity. Edit freely; the page loads this file at start (the copy built into control.js is the fallback).",
+  "neutral": {},
+  "deadpan": {
+    "layers": ["expr_deadpan_eyes", "expr_deadpan_brows"],
+    "params": { "mouthForm": -0.2, "angleY": -0.05 }
+  },
+  "amused": {
+    "layers": ["expr_smile_eyes", "expr_smile_brows", "expr_smile_mouth"],
+    "blink": false,
+    "blush": 0.3,
+    "params": { "angleZ": 0.18, "angleY": 0.08 }
+  },
+  "teasing": {
+    "layers": ["expr_teasing_eyes", "expr_teasing_brows", "expr_teasing_mouth"],
+    "params": { "angleZ": -0.22, "angleX": 0.15, "eyeX": 0.25 }
+  },
+  "annoyed": {
+    "layers": ["expr_annoyed_eyes", "expr_annoyed_brows", "expr_annoyed_mouth"],
+    "params": { "angleY": -0.12, "angleX": -0.1 }
+  },
+  "soft": {
+    "blush": 0.4,
+    "params": { "eyeOpenL": -0.25, "eyeOpenR": -0.25, "brow": 0.25, "mouthForm": 0.5, "angleZ": 0.12 }
+  },
+  "excited": {
+    "layers": ["expr_surprised_brows", "expr_smile_mouth"],
+    "blush": 0.25,
+    "params": { "brow": 0.6, "angleY": 0.15, "irisScale": 0.1 }
+  },
+  "flustered": {
+    "layers": ["expr_sad_brows"],
+    "blush": 1,
+    "params": { "eyeX": -0.5, "eyeY": 0.3, "angleX": -0.2, "angleZ": 0.1, "mouthForm": -0.3 }
+  },
+  "thinking": {
+    "params": { "eyeX": 0.55, "eyeY": -0.6, "angleX": 0.2, "angleY": 0.15, "angleZ": -0.15, "brow": -0.2, "mouthForm": -0.2 }
+  },
+  "sad": {
+    "layers": ["expr_sad_eyes", "expr_sad_brows", "expr_sad_mouth"],
+    "params": { "angleY": -0.15, "angleZ": 0.08 }
+  },
+  "surprised": {
+    "layers": ["expr_surprised_eyes", "expr_surprised_brows", "expr_surprised_mouth"],
+    "params": { "angleY": 0.12 }
+  },
+  "entity": {
+    "layers": ["expr_deadpan_eyes", "expr_deadpan_brows"],
+    "glow": 1,
+    "params": { "angleZ": 0, "angleY": 0.05 }
+  }
+}
